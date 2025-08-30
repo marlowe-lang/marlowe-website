@@ -50,6 +50,7 @@
             nodePackages.npm
             nodePackages.typescript
             nodePackages.typescript-language-server
+            pnpm
             prefetch-npm-deps
             python3Packages.pypdf2
           ];
